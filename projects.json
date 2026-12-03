@@ -6,7 +6,7 @@
       "summary": "Web Application to track home school progress",
       "tags": ["Python"],
       "repoUrl": "https://github.com/nibrocsolutions/home-school-tracker",
-      "demoUrl": "http://homeschool.nibrocsolutions.com:8080/",
+      "demoUrl": "https://homeschool.nibrocsolutions.com",
       "featured": true,
       "order": 1
     }
