@@ -29,6 +29,16 @@
       "demoUrl": "https://asteroids.nibrocsolutions.com",
       "featured": true,
       "order": 3
+    },
+    {
+      "id": "kinneyaviation",
+      "title": "Kinney Aviation",
+      "summary": "Web Application for Kinney Aviation Business'",
+      "tags": ["Python"],
+      "repoUrl": "https://github.com/nibrocsolutions/kinney-aviation-app",
+      "demoUrl": "https://kinneyaviation.nibrocsolutions.com",
+      "featured": true,
+      "order": 4
     }
   ]
 }
