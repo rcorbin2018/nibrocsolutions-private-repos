@@ -9,6 +9,16 @@
       "demoUrl": "https://homeschool.nibrocsolutions.com",
       "featured": true,
       "order": 1
+    },
+    {
+      "id": "cloud-disk",
+      "title": "Cloud Disk",
+      "summary": "Web Application to keep track of files on an external drive (attached to a raspberrypi)",
+      "tags": ["Python"],
+      "repoUrl": "https://github.com/nibrocsolutions/cloud-disk",
+      "demoUrl": "",
+      "featured": true,
+      "order": 1
     }
   ]
 }
