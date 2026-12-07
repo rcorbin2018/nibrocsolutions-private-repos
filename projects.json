@@ -19,6 +19,16 @@
       "demoUrl": "",
       "featured": true,
       "order": 2
+    },
+    {
+      "id": "asteroids",
+      "title": "Asteroids",
+      "summary": "Clone of old game from 79'",
+      "tags": ["Python"],
+      "repoUrl": "https://github.com/nibrocsolutions/asteroids",
+      "demoUrl": "https://asteroids.nibrocsolutions.com",
+      "featured": true,
+      "order": 3
     }
   ]
 }
