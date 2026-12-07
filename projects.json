@@ -32,7 +32,7 @@
     },
     {
       "id": "kinneyaviation",
-      "title": "Kinney Aviation",
+      "title": "Kinney Aviation Application",
       "summary": "Web Application for Kinney Aviation Business'",
       "tags": ["Python"],
       "repoUrl": "https://github.com/nibrocsolutions/kinney-aviation-app",
