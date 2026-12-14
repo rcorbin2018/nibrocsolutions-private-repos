@@ -39,6 +39,16 @@
       "demoUrl": "https://kinneyaviation.nibrocsolutions.com",
       "featured": true,
       "order": 4
+    },
+    {
+      "id": "govtracker",
+      "title": "Government Tracker",
+      "summary": "Web Application tracking local governments",
+      "tags": ["Python"],
+      "repoUrl": "https://github.com/nibrocsolutions/government-tracker",
+      "demoUrl": "https://gov-tracker.nibrocsolutions.com/",
+      "featured": true,
+      "order": 5
     }
   ]
 }
