@@ -31,12 +31,12 @@
       "order": 3
     },
     {
-      "id": "kinneyaviation",
-      "title": "Kinney Aviation Application",
-      "summary": "Web Application for Kinney Aviation Business",
+      "id": "noraviation",
+      "title": "Nor Aviation Application",
+      "summary": "Web Application for Nor Aviation Business",
       "tags": ["Python"],
-      "repoUrl": "https://github.com/nibrocsolutions/kinney-aviation-app",
-      "demoUrl": "https://kinneyaviation.nibrocsolutions.com",
+      "repoUrl": "https://github.com/nibrocsolutions/nor-aviation-app",
+      "demoUrl": "https://noraviation.nibrocsolutions.com",
       "featured": true,
       "order": 4
     },
